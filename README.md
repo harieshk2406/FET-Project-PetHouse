@@ -23,17 +23,6 @@ A single-page pet adoption website built with HTML, CSS and JavaScript.
 
 No installation or build step is needed.
 
-## Adding Videos
-
-Place these files in a `videos/` folder next to the HTML file:
-
-`buddy.mp4`, `luna.mp4`, `biscuit.mp4`, `max.mp4`, `mittens.mp4`, `daisy.mp4`, `thumper.mp4`, `shadow.mp4`
-
-## Customising
-
-- **Pets:** edit the `pets` array in the script.
-- **Colours:** edit the CSS variables at the top of the style block.
-- **Photos:** pet pictures are emoji placeholders. To use real photos, change the image source in the `render()` function.
 
 ## Limitations
 
