@@ -19,7 +19,7 @@ A single-page pet adoption website built with HTML, CSS and JavaScript.
    git clone https://github.com/harieshk2406/FET-Project-PetHouse.git
    ```
 
-2. Open `pethouse.html` in a web browser.
+2. Open `index.html` in a web browser.
 
 No installation or build step is needed.
 
